@@ -33,8 +33,8 @@ Use the **red laser** and walk the beam using **M1** and the **SLM mount**.
 > Once **Fiducial 1** is established, **lock PSF camera focus stage and do not change it**.
 
 1. Place the **OAP collimator** in its cage mount on the magnetic post in front of the beamsplitter cube, as per photo:
-   ![Placeholder image for OAP collimator placement in front of BS cube](images/pic-1-placeholder.png)
-![alt](url)
+![pic1_combined](https://github.com/user-attachments/assets/c1ffd7eb-31d1-43a9-8299-0f0c18d3cf29)
+
 2. Confirm the connector type is correct (**check PC vs APC**).
 3. Set the collimator height by temporarily threading it onto the rods and adjusting the post height.
 4. Adjust the angle and tilt of the OAP collimator so that it hits the centre of the **PSF camera**.
